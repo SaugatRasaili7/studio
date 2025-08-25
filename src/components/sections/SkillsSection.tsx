@@ -2,7 +2,7 @@ import { Card, CardContent } from '../ui/card';
 import { Code, Laptop, Server, Database, BrainCircuit, PenTool } from 'lucide-react';
 
 const skills = [
-  { name: 'JavaScript', icon: <Code className="h-10 w-10 glowing-icon" /> },
+  { name: 'HTML', icon: <Code className="h-10 w-10 glowing-icon" /> },
   { name: 'React', icon: <Laptop className="h-10 w-10 glowing-icon" /> },
   { name: 'Next.js', icon: <Server className="h-10 w-10 glowing-icon" /> },
   { name: 'TypeScript', icon: <Code className="h-10 w-10 glowing-icon" /> },
