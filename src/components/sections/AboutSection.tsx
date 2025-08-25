@@ -13,7 +13,7 @@ export function AboutSection() {
           <div className="grid grid-cols-1 md:grid-cols-2">
             <div className="relative h-80 md:h-auto">
               <Image
-                src="https://placehold.co/800x800.png"
+                src="https://images.unsplash.com/photo-1651281842095-487b3f1fdcc1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZW4lMjB3aXRoJTIwYmxhY2slMjBzdWl0JTIwJTIwYmx1ciUyMGZhY2V8ZW58MHx8fHwxNzU2MTE4NTY3fDA&ixlib=rb-4.1.0&q=80&w=1080"
                 alt="Saugat Rasaili"
                 layout="fill"
                 objectFit="cover"
