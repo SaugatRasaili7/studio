@@ -4,7 +4,7 @@ const projects = [
   {
     title: '3D Portfolio Website',
     description: 'An interactive portfolio built with Next.js, Tailwind CSS, and Three.js, featuring smooth animations and a dark, neon theme.',
-    imageUrl: 'https://placehold.co/600x400.png',
+    imageUrl: 'https://images.unsplash.com/photo-1699046794977-5dd4cbbda48b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8M0QlMjB3ZWJzaXRlfGVufDB8fHx8MTc1NjExODgyNnww&ixlib=rb-4.1.0&q=80&w=1080',
     tags: ['Next.js', 'Three.js', 'Tailwind CSS'],
     liveUrl: '#',
     githubUrl: '#',
