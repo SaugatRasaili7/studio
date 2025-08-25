@@ -13,7 +13,7 @@ const projects = [
   {
     title: 'E-commerce Platform',
     description: 'A full-stack e-commerce site with features like product browsing, shopping cart, and checkout process.',
-    imageUrl: 'https://placehold.co/600x400.png',
+    imageUrl: 'https://images.unsplash.com/photo-1658297063569-162817482fb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxFLWNvbW1lcmNlfGVufDB8fHx8MTc1NjExODg4OXww&ixlib=rb-4.1.0&q=80&w=1080',
     tags: ['React', 'Node.js', 'Express', 'MongoDB'],
     liveUrl: '#',
     githubUrl: '#',
