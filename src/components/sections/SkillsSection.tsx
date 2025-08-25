@@ -4,8 +4,8 @@ import { Code, Laptop, Server, Database, BrainCircuit, PenTool } from 'lucide-re
 const skills = [
   { name: 'HTML', icon: <Code className="h-10 w-10 glowing-icon" /> },
   { name: 'CSS', icon: <PenTool className="h-10 w-10 glowing-icon" /> },
-  { name: 'Next.js', icon: <Server className="h-10 w-10 glowing-icon" /> },
-  { name: 'TypeScript', icon: <Code className="h-10 w-10 glowing-icon" /> },
+  { name: 'JavaScript', icon: <Code className="h-10 w-10 glowing-icon" /> },
+  { name: 'C++', icon: <Code className="h-10 w-10 glowing-icon" /> },
   { name: 'Node.js', icon: <Server className="h-10 w-10 glowing-icon" /> },
   { name: 'Tailwind CSS', icon: <PenTool className="h-10 w-10 glowing-icon" /> },
   { name: 'Three.js', icon: <BrainCircuit className="h-10 w-10 glowing-icon" /> },
